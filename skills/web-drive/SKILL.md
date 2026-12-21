@@ -64,6 +64,8 @@ pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
+**Windows Git Bash: protect arguments that start with `/`.** MSYS rewrites any bare argument beginning with `/` into a Windows path (`--until-url /dashboard` arrives as `C:/Program Files/Git/dashboard`), so the command silently waits for, or targets, the wrong thing. Prefix such commands with `MSYS_NO_PATHCONV=1`, or pass a full URL instead of a bare path. PowerShell, cmd, macOS and Linux are unaffected.
+
 ## Authentication, including logins you cannot script
 
 Most apps are behind a login, and some of those logins **cannot be driven** —
